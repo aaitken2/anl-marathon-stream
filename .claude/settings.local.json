@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la /Users/alexa/projects/anl-marathon2/*.py /Users/alexa/projects/anl-marathon2/*.json 2>/dev/null | head -20)",
+      "Bash(openspec status:*)",
+      "Bash(openspec instructions:*)"
+    ]
+  }
+}
